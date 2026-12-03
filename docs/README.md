@@ -98,9 +98,10 @@ LinkedIn and GitHub icons in the header come from `data/social.yaml`.
 | Community calendar meetings | Managed in LFX; see below                                                |
 | Closed calls for proposals  | `content/cfp/`, kept for reference                                       |
 
-**Community calendar** (`/get-involved/about`): the _Calendar sync_ workflow copies the meetings
-from LFX into `data/calendar.json` every six hours and deploys. Do not edit that file. To update
-now, run _Actions → Calendar sync → Run workflow_.
+**Community calendar** (`/get-involved/about`): every deploy fetches the current meetings from LFX.
+Deploys run on every push to `main` and every six hours. To update now, run _Actions → Deploy → Run
+workflow_. `data/calendar.json` in the repository is only the fallback when LFX cannot be reached,
+and the data the tests use; do not edit it by hand.
 
 ## Before opening a pull request
 
