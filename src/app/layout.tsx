@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { Onest } from 'next/font/google';
 import type { ReactNode } from 'react';
 import { Analytics } from '@/components/Analytics';
 import { CookieBadge, CookieBanner } from '@/components/CookieBanner';
@@ -9,14 +8,8 @@ import { Navbar } from '@/components/Navbar';
 import { getNav, getSocial } from '@/lib/content';
 import { ICONS, OG_IMAGE, SITE_DESCRIPTION, SITE_NAME } from '@/lib/metadata';
 import { isProduction, siteUrl } from '@/lib/site';
+import '@/app/fonts.css';
 import '@/app/globals.css';
-
-const onest = Onest({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-onest',
-  display: 'swap',
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -46,7 +39,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   const [nav, social] = await Promise.all([getNav(), getSocial()]);
 
   return (
-    <html lang="en" className={onest.variable}>
+    <html lang="en">
       <body className="flex min-h-screen flex-col">
         <CookieBanner />
         <LfBar />

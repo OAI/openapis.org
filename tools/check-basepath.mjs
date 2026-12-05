@@ -5,6 +5,7 @@ const OUT = 'out';
 const BASE_PATH = (process.env.NEXT_PUBLIC_BASE_PATH ?? '').replace(/\/+$/, '');
 
 const ROOT_REF = /(?:src|href)="(\/(?!\/)[^"]*)"/g;
+const ORIGIN_HINT = /<link\b[^>]*\brel="(?:preconnect|dns-prefetch)"[^>]*>/g;
 
 async function walk(dir) {
   const out = [];
@@ -30,7 +31,7 @@ async function main() {
   for (const file of files) {
     const html = await readFile(file, 'utf8');
 
-    for (const [, ref] of html.matchAll(ROOT_REF)) {
+    for (const [, ref] of html.replace(ORIGIN_HINT, '').matchAll(ROOT_REF)) {
       if (ref.startsWith(`${BASE_PATH}/`) || ref === BASE_PATH) continue;
       const seen = offenders.get(ref) ?? { files: new Set() };
       seen.files.add(file);
