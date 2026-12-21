@@ -5,6 +5,10 @@ request. CI checks it; merging to `main` deploys automatically.
 
 Preview locally: `npm ci`, then `npm run dev` and open <http://localhost:3000>.
 
+While editing content, run `npm run dev:watch` instead. It starts the same server and, when files
+change, rebuilds the images from `assets/uploads/` and the search index from `content/`. Refresh the
+browser to see a change; Markdown edits are not pushed to an open page.
+
 ## Add a blog post
 
 1. Create `content/blog/<YYYY>/<MM>/<DD>/<slug>.md`.
@@ -32,9 +36,9 @@ Preview locally: `npm ci`, then `npm run dev` and open <http://localhost:3000>.
 
 ## Add an image or document
 
-Put the file in `assets/uploads/<YYYY>/<MM>/` and link to it under `/img/uploads/<YYYY>/<MM>/`.
-PNG, JPG and GIF are converted to WebP, so `photo.jpg` is linked as `photo.webp`. SVG and PDF keep
-their name. Never commit `public/img/`; it is generated.
+Put the file in `assets/uploads/<YYYY>/<MM>/` and link to it under `/img/uploads/<YYYY>/<MM>/`. PNG,
+JPG and GIF are converted to WebP, so `photo.jpg` is linked as `photo.webp`. SVG and PDF keep their
+name. Never commit `public/img/`; it is generated.
 
 ```markdown
 ![Arazzo workflow](/img/uploads/2026/11/arazzo-workflow.webp)

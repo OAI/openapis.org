@@ -67,11 +67,13 @@ async function parse<S extends z.ZodTypeAny>(
   return { ...result.data, body: content, file };
 }
 
+const CACHE_CONTENT = process.env.NODE_ENV === 'production';
+
 let postsCache: Promise<Post[]> | null = null;
 let pagesCache: Promise<Page[]> | null = null;
 
 export function getPosts(): Promise<Post[]> {
-  if (!postsCache) {
+  if (!postsCache || !CACHE_CONTENT) {
     postsCache = (async () => {
       const files = await walk(BLOG_DIR);
       const posts = await Promise.all(files.map((f) => parse(f, postFrontmatter)));
@@ -87,7 +89,7 @@ export function getPosts(): Promise<Post[]> {
 }
 
 export function getPages(): Promise<Page[]> {
-  if (!pagesCache) {
+  if (!pagesCache || !CACHE_CONTENT) {
     pagesCache = (async () => {
       const files = [...(await walk(PAGES_DIR)), ...(await walk(CFP_DIR))];
       return Promise.all(files.map((f) => parse(f, pageFrontmatter)));
