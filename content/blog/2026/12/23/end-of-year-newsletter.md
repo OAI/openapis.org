@@ -231,7 +231,8 @@ directly or find it on our [calendar](/get-involved/about). You can also get in 
 ### Finally...
 
 Thank you for reading our newsletter. As always, we welcome suggestions on how we can improve it or
-bring you information that can help make the most of how you use specifications published by OAI.
+bring you information that can help make the most of how you use specifications published by the
+OpenAPI Initiative.
 
 Until next time, and if you are celebrating, happy holidays! Here's to an exciting 2027!
 
