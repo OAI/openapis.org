@@ -22,9 +22,9 @@ specifications are as compatible as possible with AI and agentic use cases. Our 
 year is for OpenAPI Initiative specifications to become _the **trusted contract layer** that humans
 and agents rely on_.
 
-To get there the Initiative will focus on three areas. **Advocacy** means showcasing what our
+To get there, the Initiative will focus on three areas. **Advocacy** means showcasing what our
 specifications make possible and why they matter, sharing more regular updates on our work in
-progress, and growing our reach through a new Ambassador program. **Enablement** means making it
+progress, and growing our reach through a new ambassador program. **Enablement** means making it
 easier to adopt our specifications to solve real-world problems, through continued specification
 work, case studies, and educational resources, alongside new Special Interest Groups exploring the
 role of OpenAPI Initiative projects in AI and a refresh of this website with agent-readiness in
@@ -211,12 +211,12 @@ One benefit of the migration is that community members can now make submissions 
 a standard GitHub pull request. If you are interested in making a contribution, you can find out
 more in our [guide](https://github.com/OAI/openapis.org#add-a-blog-post).
 
-Looking ahead, we are launching an Ambassador program at the beginning of 2027 to bring more
+Looking ahead, we are launching an ambassador program at the beginning of 2027 to bring more
 advocacy for OpenAPI, Arazzo, and Overlay, and to extend our presence beyond what a handful of us
-can reach today. Ambassadors will attend and organize local conferences and meetups, create content,
-and bring fresh voices to the community, with suitable support for Ambassador activities.
-Applications will be open on a rolling basis throughout the year to both experienced and newer
-voices in the community, so keep an eye out for more details in the new year!
+can reach today. Members of the ambassador program will attend and organize local conferences and
+meetups, create content, and bring fresh voices to the community, with suitable support for
+ambassador activities. Applications will be open on a rolling basis throughout the year to both
+experienced and newer voices in the community, so keep an eye out for more details in the new year!
 
 As ever, we'd like to hear from you if you would like to work with us to tell your story, to feature
 in the Ecosystem or Member Spotlight sections that we include in our newsletters, or get involved
