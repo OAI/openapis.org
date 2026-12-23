@@ -22,14 +22,14 @@ specifications are as compatible as possible with AI and agentic use cases. Our 
 year is for OpenAPI Initiative specifications to become _the **trusted contract layer** that humans
 and agents rely on_.
 
-To get there, the Initiative will focus on three areas. **Advocacy** means showcasing what our
-specifications make possible and why they matter, sharing more regular updates on our work in
-progress, and growing our reach through a new ambassador program. **Enablement** means making it
-easier to adopt our specifications to solve real-world problems, through continued specification
-work, case studies, and educational resources, alongside new Special Interest Groups exploring the
-role of OpenAPI Initiative projects in AI and a refresh of this website with agent-readiness in
-mind. Finally, **member relationships** means amplifying the voices and stories of our members,
-starting with a series of member highlight webinars in the first quarter of 2027.
+To get there, we will focus on three areas. **Advocacy** means showcasing what our specifications
+make possible and why they matter, sharing more regular updates on our work in progress, and growing
+our reach through a new ambassador program. **Enablement** means making it easier to adopt our
+specifications to solve real-world problems, through continued specification work, case studies, and
+educational resources, alongside new Special Interest Groups exploring the role of OpenAPI
+Initiative projects in AI and a refresh of this website with agent-readiness in mind. Finally,
+**member relationships** means amplifying the voices and stories of our members, starting with a
+series of member highlight webinars in the first quarter of 2027.
 
 ### OpenAPI Specification
 
